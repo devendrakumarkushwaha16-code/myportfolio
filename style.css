@@ -1,0 +1,360 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b0f1a;
+color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#0b0f1a;
+z-index:1000;
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+color:#00f7ff;
+}
+
+nav a{
+margin-left:25px;
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+
+nav a:hover{
+color:#00f7ff;
+}
+
+/* HERO SECTION */
+
+.hero{
+padding-top:120px;
+display:flex;
+justify-content:center;
+}
+
+.hero-card{
+
+display:flex;
+flex-direction:row;
+align-items:center;
+justify-content:space-between;
+
+gap:40px;
+
+width:90%;
+max-width:1100px;
+
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+
+border-radius:20px;
+padding:40px;
+
+box-shadow:0 0 40px rgba(0,255,255,0.2);
+
+}
+
+/* IMAGE SIDE */
+
+.hero-left{
+flex:1;
+display:flex;
+justify-content:center;
+}
+
+/* TEXT SIDE */
+
+.hero-right{
+flex:1;
+}
+
+.name{
+font-size:42px;
+font-weight:700;
+margin:10px 0;
+}
+
+.hero-right h3{
+font-size:24px;
+margin-bottom:10px;
+}
+
+.typing{
+color:#00aaff;
+font-weight:bold;
+font-size:28px;
+}
+
+/* SOCIAL ICONS */
+
+.social-icons{
+margin-top:20px;
+}
+
+.social-icons a{
+display:inline-flex;
+justify-content:center;
+align-items:center;
+
+width:45px;
+height:45px;
+
+margin-right:15px;
+
+border-radius:50%;
+background:rgba(255,255,255,0.05);
+
+color:#00f7ff;
+
+font-size:20px;
+
+border:1px solid rgba(0,255,255,0.3);
+
+transition:.4s;
+}
+
+.social-icons a:hover{
+background:#00f7ff;
+color:black;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+padding:10px 25px;
+margin-top:20px;
+background:#00f7ff;
+color:black;
+border-radius:25px;
+text-decoration:none;
+}
+
+/* HEXAGON IMAGE */
+
+.hexagon{
+
+width:260px;
+height:260px;
+
+clip-path:polygon(
+25% 5%,
+75% 5%,
+100% 50%,
+75% 95%,
+25% 95%,
+0% 50%
+);
+
+border:4px solid #00f7ff;
+box-shadow:0 0 25px #00f7ff;
+
+overflow:hidden;
+}
+
+.hexagon img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* SECTION TITLES */
+
+.title{
+text-align:center;
+margin:80px 0 40px;
+font-size:32px;
+  color:#00eaff;
+}
+
+/* GLASS CARD */
+
+.glass{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border-radius:15px;
+padding:25px;
+}
+
+/* ABOUT */
+
+.about-container{
+display:flex;
+align-items:center;
+gap:40px;
+padding:0 10%;
+}
+
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+padding:0 10%;
+}
+
+.card h3{
+text-align:center;
+transition:.3s;
+  margin-bottom:10px
+}
+
+.card i{
+font-size:40px;
+color:#00f7ff;
+margin-bottom:10px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00f7ff;
+}
+
+/* EXPERIENCE */
+
+.exp-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:0 10%;
+}
+
+/* PROJECTS */
+
+.project-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+padding:0 10%;
+}
+
+.project-card{
+position:relative;
+overflow:hidden;
+border-radius:10px;
+}
+
+.project-card img{
+width:100%;
+display:block;
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,0.7);
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+opacity:0;
+transition:.4s;
+}
+
+.project-card:hover .overlay{
+opacity:1;
+}
+
+.project-buttons{
+margin-top:15px;
+display:flex;
+gap:10px;
+}
+
+.project-buttons a{
+padding:8px 15px;
+background:#00f7ff;
+color:black;
+border-radius:20px;
+text-decoration:none;
+}
+
+/* CONTACT */
+
+.contact-container{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+padding:0 10%;
+}
+
+form input,
+form textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+
+background:transparent;
+border:1px solid #555;
+
+color:white;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero-card{
+flex-direction:column;
+text-align:center;
+}
+
+.about-container{
+flex-direction:column;
+}
+
+.hexagon{
+width:200px;
+height:200px;
+}
+
+}
+/* ACHIEVEMENTS */
+
+.achievement-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:0 10%;
+}
+
+.achievement-card{
+text-align:center;
+transition:.3s;
+}
+
+.achievement-card i{
+font-size:40px;
+color:#00f7ff;
+margin-bottom:15px;
+}
+
+.achievement-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00f7ff;
+}
